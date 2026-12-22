@@ -29,6 +29,5 @@ Se você curte trocar ideias sobre Java, .NET, bancos de dados ou IA, fique à v
 📩 alinedasfrancisco@gmail.com • LinkedIn
 
 <p align="left"> <img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt=".NET" /> <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&amp;logo=csharp&amp;logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/HIBERNATE-59666C?style=for-the-badge&amp;logo=hibernate&amp;logoColor=white" alt="Hibernate" /> <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/SQL_SERVER-CC2927?style=for-the-badge&amp;logo=microsoftsqlserver&amp;logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" /> </p>
-<!--
 **alineSFrancisco/alineSFrancisco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
