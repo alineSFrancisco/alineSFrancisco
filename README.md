@@ -1,3 +1,4 @@
+<img width="2986" height="1280" alt="Gemini_Generated_Image_53e782cb" src="https://github.com/user-attachments/assets/c7dca98b-d2bc-41c6-83bd-174ee2efd39f" />
 ## Hi there 👋
 
 <!--
